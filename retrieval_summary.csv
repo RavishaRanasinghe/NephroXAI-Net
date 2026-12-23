@@ -1,0 +1,5 @@
+Retrieval check (test set),Value (%)
+5 nearest training cases vote for the true label,79.81
+Average share of 10 nearest cases with the same label as the prediction,90.81
+... when the model is correct,90.72
+... when the model is wrong,91.39

@@ -1,0 +1,16 @@
+# NephroXAI-Net - Python dependencies
+# Developed and tested on Google Colab (GPU runtime, NVIDIA T4).
+# Replace with exact versions (package==x.y.z) generated in Colab for full reproducibility.
+
+tensorflow
+keras
+numpy
+pandas
+scikit-learn
+shap
+lime
+opencv-python
+pillow
+scikit-image
+matplotlib
+tqdm

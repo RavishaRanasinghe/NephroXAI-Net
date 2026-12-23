@@ -1,0 +1,5 @@
+Group,Images,Share of test set (%),Accuracy (%)
+"All test images, single prediction",530,100.0,86.42
+"All test images, averaged over 10 views",530,100.0,85.47
+Low uncertainty (model answers),406,76.6,89.9
+High uncertainty (refer to specialist),124,23.4,75.0
